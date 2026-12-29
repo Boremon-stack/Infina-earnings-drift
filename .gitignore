@@ -1,0 +1,14 @@
+# Python and local environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+# Research data and generated snapshots
+data/cache/
+data/seed/
+Offline Research.html
+# Private project notes
+notes/
